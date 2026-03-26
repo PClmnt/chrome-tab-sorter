@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Tab Sorter</h1>
+    <p class="tab-count"></p>
+
+    <div class="section">
+      <h2>Sort Tabs</h2>
+      <button id="sort-domain">Sort by Domain</button>
+      <button id="sort-title">Sort A &rarr; Z</button>
+    </div>
+
+    <div class="section">
+      <h2>Group Tabs</h2>
+      <button id="group-domain">Group by Domain</button>
+      <button id="ungroup-all">Ungroup All</button>
+    </div>
+
+    <div class="section">
+      <h2>Deduplicate</h2>
+      <button id="close-dupes">Close Duplicate Tabs</button>
+    </div>
+
+    <div id="status" class="status hidden"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

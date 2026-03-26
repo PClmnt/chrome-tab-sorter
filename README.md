@@ -1,0 +1,1 @@
+I'm the kind of person who hates having tons of tabs open, but sometimes you just need to. This little extension lets you sort them by domain (something about the icons lining hits just right) or A-Z. You can also close duplicate tabs as well. 
